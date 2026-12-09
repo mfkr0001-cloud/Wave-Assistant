@@ -1,26 +1,19 @@
-# Wave Assistant
+# Wave Assistant v1.1.0
 
-A standalone Geode mod for Geometry Dash 2.2091.
+A Geode mod for Geometry Dash 2.2091 (Geode SDK 6.1.0).
 
-## Version 1.1.0
+## Wave Spam Assist
 
-- Displays the current Wave input state (`UP` / `DOWN`) above the player.
-- Optional hold meter while the input is held.
-- Configurable HUD response sensitivity, scale, and vertical offset.
-- Supports Android32 and Android64 builds through GitHub Actions.
-- Does not synthesize inputs, automate gameplay, or modify player physics.
+- Live presses-per-second (CPS) estimate using a rolling one-second window.
+- Configurable target CPS (4–20) as a visual rhythm reference.
+- Timing feedback: `ON BEAT`, `SLOW`, or `FAST`.
+- Timing stability percentage calculated from recent press intervals.
+- Configurable timing tolerance, HUD size and vertical offset.
+- Optional Wave Assistant icon beside the HUD, loaded from `resources/icon.png`.
+- Android32 and Android64 GitHub Actions builds.
 
-## Important note about sensitivity
-
-Wave input in Geometry Dash is digital: the player is either holding or releasing the input. The `HUD Response Sensitivity` setting changes only how quickly the visual meter fills. It does **not** change the game's actual Wave control physics or input timing.
+The mod only observes normal player input. It does not generate clicks, automate gameplay, alter Wave physics, or change input timing. CPS and timing values are visual estimates and can vary with frame rate.
 
 ## Build
 
-The included GitHub Actions workflow builds both Android32 and Android64 using Geode SDK 6.1.0. Push the project to a GitHub repository and check the **Actions** tab. Each target is uploaded as a separate workflow artifact.
-
-## Project details
-
-- Game version: 2.2091 (Android)
-- Geode SDK: 6.1.0
-- C++ standard: C++23
-- Mod ID: `mfkr0001.wave-assistant`
+Push the project to GitHub and run the included Actions workflow. It builds Android32 and Android64 using Geode SDK 6.1.0.

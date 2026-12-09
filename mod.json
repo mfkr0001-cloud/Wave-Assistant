@@ -7,7 +7,7 @@
   "name": "Wave Assistant",
   "version": "v1.1.0",
   "developer": "mfkr0001",
-  "description": "A lightweight Wave HUD with live input feedback and configurable visual response.",
+  "description": "Wave spam rhythm assistant with live CPS, timing stability feedback, target tempo and configurable HUD.",
   "repository": "https://github.com/mfkr0001-cloud/Wave-Assistant",
   "tags": [
     "gameplay",
@@ -16,36 +16,53 @@
   "settings": {
     "enabled": {
       "name": "Enable Wave Assistant",
-      "description": "Enable the Wave HUD.",
+      "description": "Enable the Wave rhythm HUD.",
       "type": "bool",
       "default": true
     },
     "show-player-hud": {
-      "name": "Show Input HUD",
-      "description": "Show the current Wave input state near the player.",
+      "name": "Show Player HUD",
+      "description": "Show the rhythm assistant near the Wave player.",
       "type": "bool",
       "default": true
     },
-    "show-hold-meter": {
-      "name": "Show Hold Meter",
-      "description": "Show a visual meter while the Wave input is held. This does not change game physics.",
+    "show-rhythm-feedback": {
+      "name": "Show Rhythm Feedback",
+      "description": "Show whether your spam is on target, too slow or too fast, plus timing stability.",
       "type": "bool",
       "default": true
     },
-    "visual-sensitivity": {
-      "name": "HUD Response Sensitivity",
-      "description": "Controls how quickly the visual hold meter fills. It does not change the actual Wave physics or input timing.",
-      "type": "float",
-      "default": 2.0,
-      "min": 0.5,
-      "max": 5.0,
+    "target-cps": {
+      "name": "Target Spam CPS",
+      "description": "Target number of presses per second. This is a visual reference only.",
+      "type": "int",
+      "default": 8,
+      "min": 4,
+      "max": 20,
       "control": {
         "slider": true
       }
     },
+    "timing-tolerance": {
+      "name": "Timing Tolerance",
+      "description": "How close your average press interval must be to the target to show ON BEAT.",
+      "type": "float",
+      "default": 0.25,
+      "min": 0.1,
+      "max": 0.6,
+      "control": {
+        "slider": true
+      }
+    },
+    "show-icon": {
+      "name": "Show Mod Icon",
+      "description": "Show the Wave Assistant icon beside the HUD.",
+      "type": "bool",
+      "default": true
+    },
     "hud-scale": {
       "name": "HUD Scale",
-      "description": "Changes the size of the input label.",
+      "description": "Changes the size of the HUD label.",
       "type": "float",
       "default": 0.45,
       "min": 0.25,
@@ -56,7 +73,7 @@
     },
     "hud-offset-y": {
       "name": "HUD Vertical Offset",
-      "description": "Moves the input label up or down relative to the Wave player.",
+      "description": "Moves the HUD up or down relative to the Wave player.",
       "type": "int",
       "default": 42,
       "min": 18,
