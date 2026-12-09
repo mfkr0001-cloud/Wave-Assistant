@@ -1,0 +1,69 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "mfkr0001.wave-assistant",
+  "name": "Wave Assistant",
+  "version": "v1.0.0",
+  "developer": "mfkr0001",
+  "description": "A lightweight Wave HUD with live input feedback and configurable visual response.",
+  "repository": "https://github.com/mfkr0001-cloud/Wave-Assistant",
+  "tags": [
+    "gameplay",
+    "utility"
+  ],
+  "settings": {
+    "enabled": {
+      "name": "Enable Wave Assistant",
+      "description": "Enable the Wave HUD.",
+      "type": "bool",
+      "default": true
+    },
+    "show-player-hud": {
+      "name": "Show Input HUD",
+      "description": "Show the current Wave input state near the player.",
+      "type": "bool",
+      "default": true
+    },
+    "show-hold-meter": {
+      "name": "Show Hold Meter",
+      "description": "Show a visual meter while the Wave input is held. This does not change game physics.",
+      "type": "bool",
+      "default": true
+    },
+    "visual-sensitivity": {
+      "name": "HUD Response Sensitivity",
+      "description": "Controls how quickly the visual hold meter fills. It does not change the actual Wave physics or input timing.",
+      "type": "float",
+      "default": 2.0,
+      "min": 0.5,
+      "max": 5.0,
+      "control": {
+        "slider": true
+      }
+    },
+    "hud-scale": {
+      "name": "HUD Scale",
+      "description": "Changes the size of the input label.",
+      "type": "float",
+      "default": 0.45,
+      "min": 0.25,
+      "max": 0.8,
+      "control": {
+        "slider": true
+      }
+    },
+    "hud-offset-y": {
+      "name": "HUD Vertical Offset",
+      "description": "Moves the input label up or down relative to the Wave player.",
+      "type": "int",
+      "default": 42,
+      "min": 18,
+      "max": 90,
+      "control": {
+        "slider": true
+      }
+    }
+  }
+}
