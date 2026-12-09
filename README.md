@@ -2,7 +2,7 @@
 
 A standalone Geode mod for Geometry Dash 2.2091.
 
-## Version 1.0.0
+## Version 1.1.0
 
 - Displays the current Wave input state (`UP` / `DOWN`) above the player.
 - Optional hold meter while the input is held.
